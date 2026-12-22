@@ -63,8 +63,8 @@
 ## Github Stats
 <p align="center">
   <img 
-    src="https://raw.githubusercontent.com/Vkzapple/Vkzapple/b1b1b3c7458afd4d2d8d24c9c342ae8a838efaf4/assets/top-langs.svg"
-    alt="Tech Stack dari semua repo publik" 
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Vkzapple&amp;layout=compact&amp;langs_count=12&amp;hide_title=true&amp;hide_border=true&amp;bg_color=30,52fa5a,4dfcff,c64dff&amp;text_color=000000&amp;cache_seconds=86400"
+    alt="Bahasa yang paling banyak digunakan di repo publik Vkzapple" 
   />
 </p>
 
