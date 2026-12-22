@@ -1,6 +1,9 @@
 <!-- HEADER -->
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=Vkzapple&color=060771" alt="Profile Views" /> 
+<a href="https://github.com/Vkzapple">
+  <img src="https://img.shields.io/badge/GitHub-060771?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 <a href="https://evekz.pages.dev"> 
   <img src="https://img.shields.io/badge/_Portfolio-060771?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio" /> 
 </a>
@@ -60,7 +63,7 @@
 ## Github Stats
 <p align="center">
   <img 
-    src="https://raw.githubusercontent.com/Vkzapple/Vkzapple/main/assets/top-langs.svg" 
+    src="https://raw.githubusercontent.com/Vkzapple/Vkzapple/b1b1b3c7458afd4d2d8d24c9c342ae8a838efaf4/assets/top-langs.svg"
     alt="Tech Stack dari semua repo publik" 
   />
 </p>
