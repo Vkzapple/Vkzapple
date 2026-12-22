@@ -60,12 +60,18 @@
   <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
 </p>
 
-## Github Stats
+### Commit Stats & Activity
+
 <p align="center">
-  <img 
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Vkzapple&amp;layout=compact&amp;langs_count=12&amp;hide_title=true&amp;hide_border=true&amp;bg_color=30,52fa5a,4dfcff,c64dff&amp;text_color=000000&amp;cache_seconds=86400"
-    alt="Bahasa yang paling banyak digunakan di repo publik Vkzapple" 
-  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vkzapple&amp;theme=tokyonight" alt="GitHub stats for Vkzapple" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=Vkzapple&amp;theme=tokyonight" alt="Contribution streak for Vkzapple" width="48%" />
+</p>
+
+### Most Used Languages & Commit Breakdown
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vkzapple&amp;theme=tokyonight" alt="Top languages by commit" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vkzapple&amp;theme=tokyonight" alt="Top languages by repository" width="48%" />
 </p>
 
 ---
